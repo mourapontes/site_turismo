@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo Local - Explore Cristino Castro-PI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="#" class="logo">Turismo Cristino Castro-PI</a>
+                <button class="hamburger" aria-label="Abrir Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#pontos-turisticos">Pontos Turísticos</a></li>
+                    <li><a href="#eventos">Eventos</a></li>
+                    <li><a href="#gastronomia">Gastronomia</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h1>Descubra os Encantos de Cristino Castro-PI</h1>
+                <p>Seu guia completo para explorar o melhor da nossa Cidade.</p>
+                <button class="btn-primary" id="explore-btn">Comece a Explorar</button>
+            </div>
+        </section>
+
+        <section id="pontos-turisticos" class="section-padded">
+            <div class="container">
+                <h2>Pontos Turísticos em Destaque</h2>
+                <div class="grid-container">
+                    <!-- Ponto Turístico 1 -->
+                    <div class="card" data-id="pt1" data-type="pontosTuristicos">
+                        <img src="https://via.placeholder.com/300x200?text=Cachoeira+Riacho+Doce" alt="Cachoeira do Riacho Doce">
+                        <h3>Cachoeira do Riacho Doce</h3>
+                        <p class="short-description">Um paraíso escondido com águas cristalinas.</p>
+                        <p class="long-description" style="display:none;">A Cachoeira do Riacho Doce é um dos tesouros naturais de Cristino Castro-PI, ideal para banho e relaxamento. Suas águas límpidas e a vegetação exuberante ao redor a tornam um local perfeito para ecoturismo. A trilha até a cachoeira é de fácil acesso e proporciona vistas deslumbrantes da flora local.</p>
+                        <p class="extra-info" style="display:none;">Horário: 8h-17h | Entrada: R$ 10,00 | Acesso: Fácil</p>
+                        <p class="location" style="display:none;">Coordenadas ou Endereço da Cachoeira</p>
+                        <a href="#" class="btn-secondary view-details">Ver Mais</a>
+                    </div>
+                    <!-- Ponto Turístico 2 -->
+                    <div class="card" data-id="pt2" data-type="pontosTuristicos">
+                        <img src="https://via.placeholder.com/300x200?text=Mirante+da+Serra" alt="Mirante da Serra">
+                        <h3>Mirante da Serra</h3>
+                        <p class="short-description">Vista panorâmica espetacular da cidade.</p>
+                        <p class="long-description" style="display:none;">O Mirante da Serra oferece uma das mais belas vistas de Cristino Castro-PI, especialmente ao pôr do sol. É um local popular para fotos e para apreciar a paisagem vasta da região, com montanhas e vales. Um pequeno quiosque de lanches funciona nos finais de semana.</p>
+                        <p class="extra-info" style="display:none;">Aberto 24h | Entrada Gratuita | Ideal para fotos</p>
+                        <p class="location" style="display:none;">Coordenadas ou Endereço do Mirante</p>
+                        <a href="#" class="btn-secondary view-details">Ver Mais</a>
+                    </div>
+                    <!-- Ponto Turístico 3 -->
+                    <div class="card" data-id="pt3" data-type="pontosTuristicos">
+                        <img src="https://via.placeholder.com/300x200?text=Igreja+Sao+Jose" alt="Igreja Matriz de São José">
+                        <h3>Igreja Matriz de São José</h3>
+                        <p class="short-description">Marco histórico e arquitetônico da cidade.</p>
+                        <p class="long-description" style="display:none;">A Igreja Matriz de São José, construída no século XIX, é um importante patrimônio histórico e cultural de Cristino Castro-PI. Sua arquitetura colonial e seus detalhes artísticos atraem visitantes e fiéis. Missas são celebradas regularmente, e o entorno da praça é um ponto de encontro.</p>
+                        <p class="extra-info" style="display:none;">Horário de Visitação: 9h-18h | Missas: Consultar programação</p>
+                        <p class="location" style="display:none;">Coordenadas ou Endereço da Igreja</p>
+                        <a href="#" class="btn-secondary view-details">Ver Mais</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="eventos" class="section-padded bg-light">
+            <div class="container">
+                <h2>Próximos Eventos</h2>
+                <div class="grid-container">
+                    <!-- Evento 1 -->
+                    <div class="card event-card" data-id="ev1" data-type="eventos">
+                        <img src="https://via.placeholder.com/300x200?text=Festival+Inverno" alt="Festival de Inverno Cultural">
+                        <h3>Festival de Inverno Cultural</h3>
+                        <p class="short-description">Música, dança e arte em um ambiente acolhedor.</p>
+                        <p class="long-description" style="display:none;">O Festival de Inverno Cultural de Cristino Castro-PI celebra as tradições artísticas da região. Com shows de música popular, apresentações de dança folclórica, exposições de arte e oficinas, o festival atrai talentos locais e visitantes de toda parte. Barracas de comida típica e artesanato completam a experiência.</p>
+                        <p class="extra-info">Data: 15/07/2024 - 20/07/2024 | Local: Praça Central e Centro Cultural | Entrada: Gratuita (alguns workshops pagos)</p>
+                        <p class="location" style="display:none;">Praça Central</p>
+                        <a href="#" class="btn-secondary view-details">Detalhes</a>
+                    </div>
+                    <!-- Evento 2 -->
+                    <div class="card event-card" data-id="ev2" data-type="eventos">
+                        <img src="https://via.placeholder.com/300x200?text=Feira+Artesanato" alt="Feira de Artesanato Local">
+                        <h3>Feira de Artesanato Local</h3>
+                        <p class="short-description">Descubra produtos únicos feitos à mão.</p>
+                        <p class="long-description" style="display:none;">A Feira de Artesanato Local é uma excelente oportunidade para adquirir peças exclusivas e apoiar os artesãos da cidade. De bordados a cerâmicas, de joias a artigos de decoração, cada item conta uma história. Há também apresentações de música ao vivo e food trucks no local.</p>
+                        <p class="extra-info">Data: Todo primeiro sábado do mês | Horário: 9h-17h | Local: Mercado Municipal | Entrada: Gratuita</p>
+                        <p class="location" style="display:none;">Mercado Municipal</p>
+                        <a href="#" class="btn-secondary view-details">Detalhes</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gastronomia" class="section-padded">
+            <div class="container">
+                <h2>Gastronomia</h2>
+                <div class="grid-container">
+                    <!-- Restaurante 1 -->
+                    <div class="card" data-id="gas1" data-type="gastronomia">
+                        <img src="https://via.placeholder.com/300x200?text=Sabor+da+Roca" alt="Restaurante Sabor da Roça">
+                        <h3>Restaurante Sabor da Roça</h3>
+                        <p class="short-description">Comida caseira com o melhor da culinária piauiense.</p>
+                        <p class="long-description" style="display:none;">O Restaurante Sabor da Roça é famoso por seus pratos típicos, preparados com ingredientes frescos e locais. Experimente a galinhada caipira, a carne de sol com nata ou o baião de dois, tudo servido em um ambiente rústico e acolhedor. Ideal para almoço em família.</p>
+                        <p class="extra-info" style="display:none;">Especialidade: Comida Regional | Preço: $$ | Horário: 11h-15h | Endereço: Rua Principal, 123</p>
+                        <p class="location" style="display:none;">Rua Principal, 123</p>
+                        <a href="#" class="btn-secondary view-details">Ver Mais</a>
+                    </div>
+                    <!-- Restaurante 2 -->
+                    <div class="card" data-id="gas2" data-type="gastronomia">
+                        <img src="https://via.placeholder.com/300x200?text=Pizzaria+Lenha" alt="Pizzaria Forno a Lenha">
+                        <h3>Pizzaria Forno a Lenha</h3>
+                        <p class="short-description">Pizzas artesanais com ingredientes frescos.</p>
+                        <p class="long-description" style="display:none;">Para os amantes de pizza, a Pizzaria Forno a Lenha oferece uma variedade de sabores, assadas em forno a lenha para um sabor autêntico. Além das pizzas tradicionais, há opções com recheios regionais e vegetarianos. O ambiente é descontraído, perfeito para noites com amigos.</p>
+                        <p class="extra-info" style="display:none;">Especialidade: Pizzas | Preço: $$ | Horário: 18h-23h | Endereço: Av. do Comércio, 456</p>
+                        <p class="location" style="display:none;">Av. do Comércio, 456</p>
+                        <a href="#" class="btn-secondary view-details">Ver Mais</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicos" class="section-padded bg-light">
+            <div class="container">
+                <h2>Serviços Locais</h2>
+                <div class="grid-container">
+                    <!-- Serviço 1 -->
+                    <div class="card" data-id="ser1" data-type="servicos">
+                        <img src="https://via.placeholder.com/300x200?text=Hotel+Imperial" alt="Hotel Estância Imperial">
+                        <h3>Hotel Estância Imperial</h3>
+                        <p class="short-description">Conforto e hospitalidade no coração da cidade.</p>
+                        <p class="long-description" style="display:none;">O Hotel Estância Imperial oferece acomodações confortáveis e serviços de qualidade para sua estadia em Cristino Castro-PI. Com quartos equipados, piscina, café da manhã regional e atendimento atencioso, é a escolha ideal para quem busca descanso e comodidade.</p>
+                        <p class="extra-info" style="display:none;">Tipo: Hotel | Quartos: 30 | Diária média: R$ 200 | Endereço: Praça da Matriz, 50</p>
+                        <p class="location" style="display:none;">Praça da Matriz, 50</p>
+                        <a href="#" class="btn-secondary view-details">Ver Mais</a>
+                    </div>
+                    <!-- Serviço 2 -->
+                    <div class="card" data-id="ser2" data-type="servicos">
+                        <img src="https://via.placeholder.com/300x200?text=Agencia+Aventura" alt="Agência de Turismo Aventura Piauí">
+                        <h3>Agência de Turismo Aventura Piauí</h3>
+                        <p class="short-description">Organização de roteiros e passeios pela região.</p>
+                        <p class="long-description" style="display:none;">A Agência Aventura Piauí é especializada em roteiros personalizados e passeios guiados pelos principais atrativos naturais e culturais de Cristino Castro-PI e arredores. Oferece pacotes para cachoeiras, trilhas, visitas a sítios arqueológicos e experiências de turismo rural. Guias experientes e equipamentos de segurança garantidos.</p>
+                        <p class="extra-info" style="display:none;">Serviço: Roteiros Turísticos | Contato: (89) 98765-4321 | Endereço: Rua do Turista, 10</p>
+                        <p class="location" style="display:none;">Rua do Turista, 10</p>
+                        <a href="#" class="btn-secondary view-details">Ver Mais</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section-padded">
+            <div class="container">
+                <h2>Entre em Contato</h2>
+                <p>Tem alguma dúvida ou sugestão? Envie-nos uma mensagem!</p>
+                <form class="contact-form">
+                    <input type="text" placeholder="Seu Nome" required>
+                    <input type="email" placeholder="Seu E-mail" required>
+                    <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+                    <button type="submit" class="btn-primary">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Turismo Cristino Castro-PI. Todos os direitos reservados.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal para detalhes -->
+    <div id="details-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <img id="modal-image" src="" alt="Imagem do Local">
+            <h3 id="modal-title"></h3>
+            <p id="modal-description"></p>
+            <p id="modal-info"></p>
+            <div id="modal-map" style="height: 200px; width: 100%; background-color: #eee; display: flex; align-items: center; justify-content: center; color: #555;">
+                <p>Mapa aqui (simulado)</p>
+            </div>
+            <button class="btn-primary" style="margin-top: 1rem;">Ver no Mapa Real</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
